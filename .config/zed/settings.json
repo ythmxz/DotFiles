@@ -1,0 +1,20 @@
+{
+  "disable_ai": true,
+  "git_panel": {
+    "tree_view": true,
+  },
+  "colorize_brackets": true,
+  "format_on_save": "on",
+  "ui_font_family": "Adwaita Mono",
+  "buffer_font_family": "Adwaita Mono",
+  "theme": {
+    "mode": "system",
+    "light": "DankShell Light Transparent",
+    "dark": "DankShell Dark Transparent",
+  },
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "use_system_prompts": false,
+  "use_system_path_prompts": false,
+}
