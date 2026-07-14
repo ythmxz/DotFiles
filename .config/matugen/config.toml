@@ -1,0 +1,14 @@
+[config]
+
+[templates.helix]
+input_path = '/home/yuri/.config/matugen/templates/helix.toml'
+output_path = '/home/yuri/.config/helix/themes/dankcolors.toml'
+post_hook = 'pkill -USR1 hx || true'
+
+[templates.yazi-theme]
+input_path = '/home/yuri/.config/matugen/templates/yazi-theme.toml'
+output_path = '/home/yuri/.config/yazi/theme.toml'
+
+[templates.yazi-syntax]
+input_path = '/home/yuri/.config/matugen/templates/yazi-syntax.tmTheme'
+output_path = '/home/yuri/.config/yazi/dankcolors.tmTheme'

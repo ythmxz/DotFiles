@@ -1,0 +1,264 @@
+# Dynamic Helix theme for DMS
+
+# Syntax highlighting
+
+attribute = 'ansi_bright_cyan'
+
+type = 'ansi_bright_yellow'
+'type.builtin' = 'ansi_yellow'
+'type.parameter' = 'ansi_bright_yellow'
+'type.enum.variant' = 'ansi_bright_magenta'
+constructor = 'ansi_bright_magenta'
+
+constant = 'ansi_bright_blue'
+'constant.builtin' = 'ansi_bright_magenta'
+'constant.builtin.boolean' = 'ansi_bright_magenta'
+'constant.character' = 'ansi_bright_green'
+'constant.character.escape' = 'ansi_bright_red'
+'constant.numeric' = 'ansi_bright_yellow'
+'constant.numeric.integer' = 'ansi_bright_yellow'
+'constant.numeric.float' = 'ansi_bright_yellow'
+
+string = 'ansi_bright_green'
+'string.regexp' = 'ansi_bright_cyan'
+'string.special' = 'ansi_bright_cyan'
+'string.special.path' = 'ansi_bright_blue'
+'string.special.url' = { fg = 'ansi_bright_cyan', underline = { style = 'line' } }
+'string.special.symbol' = 'ansi_bright_magenta'
+
+comment = 'ansi_bright_black'
+'comment.line.documentation' = { fg = 'ansi_bright_black', modifiers = ['italic'] }
+'comment.block.documentation' = { fg = 'ansi_bright_black', modifiers = ['italic'] }
+'comment.unused' = { fg = 'ansi_bright_black', modifiers = ['dim'] }
+
+variable = 'foreground'
+'variable.builtin' = 'ansi_bright_red'
+'variable.parameter' = 'ansi_bright_cyan'
+'variable.other.member' = 'ansi_bright_cyan'
+'variable.other.member.private' = 'ansi_cyan'
+
+label = 'ansi_bright_yellow'
+
+punctuation = 'on_surface_variant'
+'punctuation.delimiter' = 'on_surface_variant'
+'punctuation.bracket' = 'on_surface_variant'
+'punctuation.special' = 'ansi_bright_red'
+
+keyword = 'ansi_bright_magenta'
+'keyword.control' = 'ansi_bright_magenta'
+'keyword.control.conditional' = 'ansi_bright_magenta'
+'keyword.control.repeat' = 'ansi_bright_magenta'
+'keyword.control.import' = 'ansi_bright_magenta'
+'keyword.control.return' = 'ansi_bright_red'
+'keyword.control.exception' = 'ansi_bright_red'
+'keyword.operator' = 'ansi_bright_cyan'
+'keyword.directive' = 'ansi_bright_red'
+'keyword.function' = 'ansi_bright_magenta'
+'keyword.storage' = 'ansi_bright_magenta'
+'keyword.storage.type' = 'ansi_bright_magenta'
+'keyword.storage.modifier' = 'ansi_bright_magenta'
+
+operator = 'ansi_bright_cyan'
+
+function = 'ansi_bright_blue'
+'function.builtin' = 'ansi_bright_cyan'
+'function.method' = 'ansi_bright_blue'
+'function.method.private' = 'ansi_blue'
+'function.macro' = 'ansi_bright_red'
+'function.special' = 'ansi_bright_red'
+
+tag = 'ansi_bright_magenta'
+'tag.builtin' = 'ansi_bright_magenta'
+namespace = 'ansi_bright_blue'
+special = 'ansi_bright_red'
+
+# Markup
+
+'markup.heading' = { fg = 'primary', modifiers = ['bold'] }
+'markup.heading.marker' = 'secondary'
+'markup.heading.1' = { fg = 'primary', modifiers = ['bold'] }
+'markup.heading.2' = { fg = 'secondary', modifiers = ['bold'] }
+'markup.heading.3' = { fg = 'tertiary', modifiers = ['bold'] }
+
+'markup.list' = 'secondary'
+'markup.list.checked' = 'ansi_bright_green'
+'markup.list.unchecked' = 'ansi_bright_yellow'
+
+'markup.bold' = { modifiers = ['bold'] }
+'markup.italic' = { modifiers = ['italic'] }
+'markup.strikethrough' = { modifiers = ['crossed_out'] }
+
+'markup.link.url' = { fg = 'ansi_bright_cyan', underline = { style = 'line' } }
+'markup.link.label' = 'ansi_bright_blue'
+'markup.link.text' = 'primary'
+
+'markup.quote' = { fg = 'on_surface_variant', modifiers = ['italic'] }
+'markup.raw' = 'ansi_bright_green'
+'markup.raw.inline' = { fg = 'ansi_bright_green', bg = 'surface_container_low' }
+'markup.raw.block' = 'ansi_bright_green'
+
+'markup.normal.completion' = { fg = 'on_surface', bg = 'surface_container' }
+'markup.normal.hover' = { fg = 'on_surface', bg = 'surface_container' }
+'markup.heading.completion' = { fg = 'primary', modifiers = ['bold'] }
+'markup.heading.hover' = { fg = 'primary', modifiers = ['bold'] }
+'markup.raw.inline.completion' = { fg = 'ansi_bright_green', bg = 'surface_container_low' }
+'markup.raw.inline.hover' = { fg = 'ansi_bright_green', bg = 'surface_container_low' }
+
+# Version control
+
+'diff.plus' = 'ansi_green'
+'diff.plus.gutter' = 'ansi_bright_green'
+'diff.minus' = 'ansi_red'
+'diff.minus.gutter' = 'ansi_bright_red'
+'diff.delta' = 'ansi_blue'
+'diff.delta.gutter' = 'ansi_bright_blue'
+'diff.delta.moved' = 'ansi_bright_cyan'
+'diff.delta.conflict' = 'ansi_bright_magenta'
+
+# Interface
+
+'ui.background' = { bg = 'background' }
+'ui.background.separator' = { fg = 'outline_variant' }
+
+'ui.gutter' = { bg = 'background' }
+'ui.gutter.selected' = { bg = 'surface_container_low' }
+'ui.linenr' = { fg = 'outline' }
+'ui.linenr.selected' = { fg = 'primary', modifiers = ['bold'] }
+
+'ui.statusline' = { fg = 'on_surface', bg = 'surface_container' }
+'ui.statusline.inactive' = { fg = 'on_surface_variant', bg = 'surface_container_low' }
+'ui.statusline.normal' = { fg = 'on_primary', bg = 'primary', modifiers = ['bold'] }
+'ui.statusline.insert' = { fg = 'on_secondary', bg = 'secondary', modifiers = ['bold'] }
+'ui.statusline.select' = { fg = 'on_tertiary', bg = 'tertiary', modifiers = ['bold'] }
+'ui.statusline.separator' = { fg = 'outline' }
+
+'ui.bufferline' = { fg = 'on_surface_variant', bg = 'surface_container_low' }
+'ui.bufferline.background' = { bg = 'surface_container_lowest' }
+'ui.bufferline.active' = { fg = 'on_primary_container', bg = 'primary_container', modifiers = ['bold'] }
+
+'ui.popup' = { fg = 'on_surface', bg = 'surface_container' }
+'ui.popup.info' = { fg = 'on_tertiary_container', bg = 'tertiary_container' }
+
+'ui.picker.header' = { fg = 'on_surface_variant', bg = 'surface_container_high' }
+'ui.picker.header.column' = { fg = 'on_surface_variant', bg = 'surface_container_high' }
+'ui.picker.header.column.active' = { fg = 'primary', bg = 'surface_container_high', modifiers = ['bold'] }
+
+'ui.window' = { fg = 'outline_variant' }
+'ui.help' = { fg = 'on_surface', bg = 'surface_container_high' }
+
+'ui.text' = { fg = 'on_surface' }
+'ui.text.focus' = { fg = 'on_primary_container', bg = 'primary_container' }
+'ui.text.inactive' = { fg = 'on_surface_variant', modifiers = ['dim'] }
+'ui.text.info' = { fg = 'on_tertiary_container' }
+'ui.text.directory' = { fg = 'primary' }
+
+'ui.virtual.ruler' = { bg = 'surface_container_low' }
+'ui.virtual.whitespace' = { fg = 'outline_variant' }
+'ui.virtual.indent-guide' = { fg = 'outline_variant' }
+'ui.virtual.inlay-hint' = { fg = 'on_surface_variant', bg = 'surface_container_low' }
+'ui.virtual.inlay-hint.parameter' = { fg = 'secondary', bg = 'surface_container_low' }
+'ui.virtual.inlay-hint.type' = { fg = 'tertiary', bg = 'surface_container_low' }
+'ui.virtual.wrap' = { fg = 'outline' }
+'ui.virtual.jump-label' = { fg = 'ansi_bright_yellow', modifiers = ['bold'] }
+
+'ui.menu' = { fg = 'on_surface', bg = 'surface_container' }
+'ui.menu.selected' = { fg = 'on_primary_container', bg = 'primary_container', modifiers = ['bold'] }
+'ui.menu.scroll' = { fg = 'primary', bg = 'surface_container_highest' }
+
+'ui.selection' = { fg = 'on_primary_container', bg = 'primary_container' }
+'ui.selection.primary' = { fg = 'on_secondary_container', bg = 'secondary_container' }
+
+'ui.highlight' = { bg = 'surface_container_high' }
+'ui.highlight.frameline' = { fg = 'on_error_container', bg = 'error_container' }
+
+'ui.cursorline.primary' = { bg = 'surface_container_low' }
+'ui.cursorline.secondary' = { bg = 'surface_container_lowest' }
+'ui.cursorcolumn.primary' = { bg = 'surface_container_low' }
+'ui.cursorcolumn.secondary' = { bg = 'surface_container_lowest' }
+
+'ui.cursor' = { fg = 'on_primary', bg = 'primary' }
+'ui.cursor.normal' = { fg = 'on_primary', bg = 'primary' }
+'ui.cursor.insert' = { fg = 'on_secondary', bg = 'secondary' }
+'ui.cursor.select' = { fg = 'on_tertiary', bg = 'tertiary' }
+'ui.cursor.primary' = { fg = 'on_primary', bg = 'primary' }
+'ui.cursor.primary.normal' = { fg = 'on_primary', bg = 'primary' }
+'ui.cursor.primary.insert' = { fg = 'on_secondary', bg = 'secondary' }
+'ui.cursor.primary.select' = { fg = 'on_tertiary', bg = 'tertiary' }
+'ui.cursor.match' = { fg = 'on_secondary_container', bg = 'secondary_container', modifiers = ['bold'] }
+
+'ui.debug.breakpoint' = { fg = 'error' }
+'ui.debug.active' = { fg = 'on_error_container', bg = 'error_container' }
+
+# Diagnostics and snippets
+
+warning = 'ansi_bright_yellow'
+error = 'error'
+info = 'ansi_bright_blue'
+hint = 'ansi_bright_cyan'
+
+diagnostic = { underline = { color = 'outline', style = 'curl' } }
+'diagnostic.hint' = { underline = { color = 'ansi_bright_cyan', style = 'curl' } }
+'diagnostic.info' = { underline = { color = 'ansi_bright_blue', style = 'curl' } }
+'diagnostic.warning' = { underline = { color = 'ansi_bright_yellow', style = 'curl' } }
+'diagnostic.error' = { underline = { color = 'error', style = 'curl' } }
+'diagnostic.unnecessary' = { modifiers = ['dim'] }
+'diagnostic.deprecated' = { modifiers = ['crossed_out'] }
+
+tabstop = { fg = 'on_secondary_container', bg = 'secondary_container', modifiers = ['italic'] }
+
+[palette]
+
+background = '{{colors.background.default.hex}}'
+foreground = '{{colors.on_surface.default.hex}}'
+
+surface = '{{colors.surface.default.hex}}'
+surface_dim = '{{colors.surface_dim.default.hex}}'
+surface_container_lowest = '{{colors.surface_container_lowest.default.hex}}'
+surface_container_low = '{{colors.surface_container_low.default.hex}}'
+surface_container = '{{colors.surface_container.default.hex}}'
+surface_container_high = '{{colors.surface_container_high.default.hex}}'
+surface_container_highest = '{{colors.surface_container_highest.default.hex}}'
+
+on_surface = '{{colors.on_surface.default.hex}}'
+on_surface_variant = '{{colors.on_surface_variant.default.hex}}'
+outline = '{{colors.outline.default.hex}}'
+outline_variant = '{{colors.outline_variant.default.hex}}'
+
+primary = '{{colors.primary.default.hex}}'
+on_primary = '{{colors.on_primary.default.hex}}'
+primary_container = '{{colors.primary_container.default.hex}}'
+on_primary_container = '{{colors.on_primary_container.default.hex}}'
+
+secondary = '{{colors.secondary.default.hex}}'
+on_secondary = '{{colors.on_secondary.default.hex}}'
+secondary_container = '{{colors.secondary_container.default.hex}}'
+on_secondary_container = '{{colors.on_secondary_container.default.hex}}'
+
+tertiary = '{{colors.tertiary.default.hex}}'
+on_tertiary = '{{colors.on_tertiary.default.hex}}'
+tertiary_container = '{{colors.tertiary_container.default.hex}}'
+on_tertiary_container = '{{colors.on_tertiary_container.default.hex}}'
+
+error = '{{colors.error.default.hex}}'
+on_error = '{{colors.on_error.default.hex}}'
+error_container = '{{colors.error_container.default.hex}}'
+on_error_container = '{{colors.on_error_container.default.hex}}'
+
+ansi_black = '{{dank16.color0.default.hex}}'
+ansi_red = '{{dank16.color1.default.hex}}'
+ansi_green = '{{dank16.color2.default.hex}}'
+ansi_yellow = '{{dank16.color3.default.hex}}'
+ansi_blue = '{{dank16.color4.default.hex}}'
+ansi_magenta = '{{dank16.color5.default.hex}}'
+ansi_cyan = '{{dank16.color6.default.hex}}'
+ansi_white = '{{dank16.color7.default.hex}}'
+
+ansi_bright_black = '{{dank16.color8.default.hex}}'
+ansi_bright_red = '{{dank16.color9.default.hex}}'
+ansi_bright_green = '{{dank16.color10.default.hex}}'
+ansi_bright_yellow = '{{dank16.color11.default.hex}}'
+ansi_bright_blue = '{{dank16.color12.default.hex}}'
+ansi_bright_magenta = '{{dank16.color13.default.hex}}'
+ansi_bright_cyan = '{{dank16.color14.default.hex}}'
+ansi_bright_white = '{{dank16.color15.default.hex}}'
+
