@@ -1,0 +1,4 @@
+[mgr]
+sort_by = 'natural'
+sort_sensitive = true
+sort_translit = true
