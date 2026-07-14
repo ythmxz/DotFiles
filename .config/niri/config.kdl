@@ -1,0 +1,142 @@
+input {
+	keyboard {
+		xkb {
+			layout "br"
+			variant "abnt2"
+		}
+		
+		numlock
+	}
+	
+	touchpad {
+		tap
+		natural-scroll
+		scroll-method "two-finger"
+		disabled-on-external-mouse
+	}
+	
+	// warp-mouse-to-focus mode="center-xy"
+	// focus-follows-mouse max-scroll-amount="0%"
+	mod-key "Super"
+	mod-key-nested "Alt"
+}
+
+output "eDP-1" {
+	mode "192x1080@60"
+	scale 1
+	transform "normal"
+	position x=0 y=0
+	focus-at-startup
+}
+
+layout {
+	gaps 4
+	always-center-single-column
+	background-color "transparent"
+	
+	preset-column-widths {
+		proportion 0.33
+		proportion 0.5
+		proportion 0.66
+	}
+	
+	default-column-width { proportion 0.5; }
+	
+	preset-window-heights {
+		proportion 0.33
+		proportion 0.5
+		proportion 0.66
+		proportion 1.0
+	}
+	
+	focus-ring {
+		width 2
+		active-color "#ffffff"
+		inactive-color "#808080"
+		urgent-color "#f38ba8"
+	}
+	
+	tab-indicator {
+		place-within-column
+		gap 6
+		width 4
+		position "bottom"
+		gaps-between-tabs 4
+		corner-radius 8
+		active-color "#ffffff"
+		inactive-color "#808080"
+		urgent-color "#f38ba8"
+	}
+	
+	insert-hint {
+		color "#ffffff50"
+	}
+}
+
+prefer-no-csd
+screenshot-path "~/Pictures/Screenshots/Screenshot %Y-%m-%d %H-%M-%S.png"
+
+/-environment {
+  XDG_CURRENT_DESKTOP "niri"
+}
+
+cursor {
+	xcursor-theme "Adwaita"
+	xcursor-size 24
+}
+
+overview {
+	workspace-shadow {
+		off
+	}
+}
+
+clipboard {
+	disable-primary
+}
+
+hotkey-overlay {
+	skip-at-startup
+	hide-not-bound
+}
+
+config-notification {
+	disable-failed
+}
+
+blur {
+    passes 3
+    offset 3
+    noise 0.02
+    saturation 1.5
+}
+
+gestures {
+	hot-corners {
+		off
+	}
+}
+
+recent-windows {
+	highlight {
+		active-color "#ffffff"
+		urgent-color "#f38ba8"
+		corner-radius 12
+	}
+	
+	binds {
+        Alt+Tab         { next-window     scope="output"; }
+        Alt+Shift+Tab   { previous-window scope="output"; }
+        Alt+grave       { next-window     scope="output" filter="app-id"; }
+        Alt+Shift+grave { previous-window scope="output" filter="app-id"; }
+    }
+}
+
+debug {
+    honor-xdg-activation-with-invalid-serial
+}
+
+include "animations.kdl"
+include "rules.kdl"
+include "dms/binds.kdl"
+include "dms/colors.kdl"
