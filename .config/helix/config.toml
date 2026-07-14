@@ -1,0 +1,12 @@
+theme = 'dankcolors'
+
+[editor]
+line-number = 'relative'
+cursorline = true
+trim-final-newlines = true
+trim-trailing-whitespace = true
+
+[editor.cursor-shape]
+insert = 'bar'
+normal = 'block'
+select = 'underline'
