@@ -1,16 +1,22 @@
 {
+  "cli_default_open_behavior": "existing_window",
+  "icon_theme": {
+    "mode": "system",
+    "light": "Colored Zed Icons Theme Light",
+    "dark": "Colored Zed Icons Theme Dark"
+  },
   "disable_ai": true,
   "git_panel": {
     "tree_view": true,
   },
   "colorize_brackets": true,
   "format_on_save": "on",
-  "ui_font_family": "Adwaita Mono",
-  "buffer_font_family": "Adwaita Mono",
+  "ui_font_family": "JetBrainsMono Nerd Font",
+  "buffer_font_family": "JetBrainsMono Nerd Font",
   "theme": {
     "mode": "system",
-    "light": "DankShell Light Transparent",
-    "dark": "DankShell Dark Transparent",
+    "light": "DankShell Light",
+    "dark": "DankShell Dark",
   },
   "session": {
     "trust_all_worktrees": true,
