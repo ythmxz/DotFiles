@@ -1,20 +1,22 @@
+spawn-at-startup "~/.config/scripts/restore-brightness.sh"
+
 input {
 	keyboard {
 		xkb {
 			layout "br"
 			variant "abnt2"
 		}
-		
+
 		numlock
 	}
-	
+
 	touchpad {
 		tap
 		natural-scroll
 		scroll-method "two-finger"
 		disabled-on-external-mouse
 	}
-	
+
 	// warp-mouse-to-focus mode="center-xy"
 	// focus-follows-mouse max-scroll-amount="0%"
 	mod-key "Super"
@@ -33,29 +35,29 @@ layout {
 	gaps 4
 	always-center-single-column
 	background-color "transparent"
-	
+
 	preset-column-widths {
-		proportion 0.33
+		proportion 0.33333
 		proportion 0.5
-		proportion 0.66
+		proportion 0.66667
 	}
-	
+
 	default-column-width { proportion 0.5; }
-	
+
 	preset-window-heights {
-		proportion 0.33
+		proportion 0.33333
 		proportion 0.5
-		proportion 0.66
+		proportion 0.66667
 		proportion 1.0
 	}
-	
+
 	focus-ring {
 		width 2
 		active-color "#ffffff"
 		inactive-color "#808080"
 		urgent-color "#f38ba8"
 	}
-	
+
 	tab-indicator {
 		place-within-column
 		gap 6
@@ -67,7 +69,7 @@ layout {
 		inactive-color "#808080"
 		urgent-color "#f38ba8"
 	}
-	
+
 	insert-hint {
 		color "#ffffff50"
 	}
@@ -76,7 +78,7 @@ layout {
 prefer-no-csd
 screenshot-path "~/Pictures/Screenshots/Screenshot %Y-%m-%d %H-%M-%S.png"
 
-/-environment {
+environment {
   XDG_CURRENT_DESKTOP "niri"
 }
 
@@ -123,7 +125,7 @@ recent-windows {
 		urgent-color "#f38ba8"
 		corner-radius 12
 	}
-	
+
 	binds {
         Alt+Tab         { next-window     scope="output"; }
         Alt+Shift+Tab   { previous-window scope="output"; }
@@ -136,7 +138,7 @@ debug {
     honor-xdg-activation-with-invalid-serial
 }
 
-include "animations.kdl"
-include "rules.kdl"
 include "dms/binds.kdl"
 include "dms/colors.kdl"
+include "animations.kdl"
+include "rules.kdl"
