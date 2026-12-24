@@ -20,6 +20,12 @@ layout {
     }
 
     default-column-width { proportion 0.5; }
+
+    tab-indicator {
+        gap 4
+        position "bottom"
+        place-within-column
+    }
 }
 
 layer-rule {
