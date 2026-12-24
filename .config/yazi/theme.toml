@@ -1,0 +1,298 @@
+# Dynamic Yazi theme for DMS usando cores ANSI do Ghostty (dankcolors)
+# Atualiza EM TEMPO REAL ao trocar o wallpaper/tema no DMS sem reiniciar o Yazi!
+# Mapeamento no Ghostty dankcolors:
+#   cyan = primary | magenta = primary_container | blue/green/yellow/red = dank16
+#   black = background | gray/white = foreground | darkgray = surface/border
+
+[flavor]
+dark  = ''
+light = ''
+
+# Fundo vazio herda a transparência + blur configurados no Ghostty
+[app]
+overall = {}
+
+[mgr]
+cwd = { fg = 'cyan', bold = true }
+
+find_keyword  = { fg = 'yellow', bold = true, italic = true, underline = true }
+find_position = { fg = 'black', bg = 'blue', bold = true, italic = true }
+
+# Sem fg fixo: herda a cor da linha (mantém contraste alto mesmo quando selecionado!)
+symlink_target = { italic = true }
+
+# Marcadores e contadores usando a mesma convenção semântica:
+# copied=green, cut=red, marked=blue, selected=yellow
+marker_copied   = { fg = 'green', bg = 'green' }
+marker_cut      = { fg = 'red', bg = 'red' }
+marker_marked   = { fg = 'blue', bg = 'blue' }
+marker_selected = { fg = 'yellow', bg = 'yellow' }
+marker_symbol   = '│'
+
+count_copied   = { fg = 'black', bg = 'green', bold = true }
+count_cut      = { fg = 'black', bg = 'red', bold = true }
+count_selected = { fg = 'black', bg = 'yellow', bold = true }
+
+border_symbol = '│'
+border_style  = { fg = 'darkgray' }
+
+# Preview de código continua usando o .tmTheme dinâmico gerado pelo matugen
+syntect_theme = '~/.config/yazi/dankcolors.tmTheme'
+
+[tabs]
+active   = { fg = 'black', bg = 'cyan', bold = true }
+inactive = { fg = 'gray', bg = 'darkgray' }
+
+sep_inner = { open = '', close = '' }
+sep_outer = { open = '', close = '' }
+
+[mode]
+# Mesmo esquema de modos do Helix (normal=primary/cyan, select=blue, unset=red)
+normal_main = { fg = 'black', bg = 'cyan', bold = true }
+normal_alt  = { fg = 'cyan', bg = 'darkgray' }
+
+select_main = { fg = 'black', bg = 'blue', bold = true }
+select_alt  = { fg = 'blue', bg = 'darkgray' }
+
+unset_main = { fg = 'black', bg = 'red', bold = true }
+unset_alt  = { fg = 'red', bg = 'darkgray' }
+
+[indicator]
+parent  = { fg = 'white', bg = 'darkgray' }
+current = { fg = 'black', bg = 'cyan', bold = true }
+preview = { fg = 'blue', underline = true }
+padding = { open = '█', close = '█' }
+
+[status]
+overall = {}
+
+sep_left  = { open = '', close = '' }
+sep_right = { open = '', close = '' }
+
+perm_sep   = { fg = 'darkgray' }
+perm_type  = { fg = 'green' }
+perm_read  = { fg = 'yellow' }
+perm_write = { fg = 'red' }
+perm_exec  = { fg = 'blue' }
+
+progress_label  = { fg = 'white', bold = true }
+progress_normal = { fg = 'green', bg = 'darkgray' }
+progress_error  = { fg = 'black', bg = 'red' }
+
+[which]
+cols = 3
+mask = {}
+cand = { fg = 'cyan', bold = true }
+rest = { fg = 'gray', dim = true }
+desc = { fg = 'white' }
+separator = '  '
+separator_style = { fg = 'darkgray' }
+
+[confirm]
+border     = { fg = 'cyan' }
+title      = { fg = 'cyan', bold = true }
+body       = { fg = 'white' }
+list       = { fg = 'gray' }
+btn_yes    = { fg = 'black', bg = 'cyan', bold = true }
+btn_no     = { fg = 'white', bg = 'darkgray' }
+btn_labels = [ '  [Y]es  ', '  (N)o  ' ]
+
+[spot]
+border   = { fg = 'cyan' }
+title    = { fg = 'cyan', bold = true }
+tbl_col  = { fg = 'cyan', bold = true }
+tbl_cell = { fg = 'black', bg = 'magenta', bold = true }
+
+[notify]
+title_info  = { fg = 'cyan', bold = true }
+title_warn  = { fg = 'yellow', bold = true }
+title_error = { fg = 'red', bold = true }
+
+icon_info  = ''
+icon_warn  = ''
+icon_error = ''
+
+[pick]
+border   = { fg = 'cyan' }
+active   = { fg = 'black', bg = 'magenta', bold = true }
+inactive = { fg = 'gray' }
+
+[input]
+border   = { fg = 'cyan' }
+title    = { fg = 'cyan', bold = true }
+value    = { fg = 'white' }
+selected = { fg = 'black', bg = 'magenta' }
+
+[cmp]
+border   = { fg = 'cyan' }
+active   = { fg = 'black', bg = 'magenta', bold = true }
+inactive = { fg = 'gray' }
+
+icon_file    = ''
+icon_folder  = ''
+icon_command = ''
+
+[tasks]
+border  = { fg = 'cyan' }
+title   = { fg = 'cyan', bold = true }
+hovered = { fg = 'black', bg = 'magenta', bold = true }
+
+[help]
+on      = { fg = 'cyan', bold = true }
+run     = { fg = 'blue' }
+desc    = { fg = 'gray' }
+hovered = { fg = 'black', bg = 'magenta', bold = true }
+footer  = { fg = 'white', bg = 'darkgray' }
+
+[filetype]
+rules = [
+	{ mime = 'image/*', fg = 'yellow' },
+	{ mime = '{audio,video}/*', fg = 'blue' },
+	{ mime = 'application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}', fg = 'red' },
+	{ mime = 'application/{pdf,doc,rtf,msword,vnd.openxmlformats-officedocument.*}', fg = 'lightcyan' },
+	{ mime = 'text/*', fg = 'reset' },
+	{ mime = 'application/{json,ndjson,xml,yaml,toml,javascript,wasm}', fg = 'reset' },
+	{ mime = 'inode/empty', fg = 'gray', dim = true, italic = true },
+	{ mime = 'vfs/{absent,stale}', fg = 'gray', dim = true },
+	{ url = '*', is = 'orphan', fg = 'black', bg = 'red' },
+	{ url = '*', is = 'exec', fg = 'green', bold = true },
+	{ url = '*', is = 'dummy', fg = 'black', bg = 'red' },
+	{ url = '*/', fg = 'cyan', bold = true },
+	{ url = '*', fg = 'reset' },
+]
+
+# Ícones seguindo as cores ANSI do sistema (também atualizam em tempo real!)
+[icon]
+prepend_dirs = [
+	{ name = '.config',      text = '', fg = 'blue' },
+	{ name = '.git',         text = '', fg = 'red' },
+	{ name = '.github',      text = '', fg = 'blue' },
+	{ name = '.local',       text = '', fg = 'blue' },
+	{ name = '.ssh',         text = '󰣀', fg = 'blue' },
+	{ name = 'Desktop',      text = '', fg = 'cyan' },
+	{ name = 'Documents',    text = '󰈙', fg = 'cyan' },
+	{ name = 'Downloads',    text = '', fg = 'cyan' },
+	{ name = 'Godot',        text = '', fg = 'cyan' },
+	{ name = 'Music',        text = '', fg = 'cyan' },
+	{ name = 'Pictures',     text = '', fg = 'cyan' },
+	{ name = 'Projects',     text = '󰲋', fg = 'cyan' },
+	{ name = 'Public',       text = '', fg = 'cyan' },
+	{ name = 'Templates',    text = '󱧶', fg = 'cyan' },
+	{ name = 'Videos',       text = '', fg = 'cyan' },
+	{ name = 'Wallpapers',   text = '󰸉', fg = 'cyan' },
+	{ name = 'node_modules', text = '', fg = 'gray' },
+]
+
+prepend_files = [
+	{ name = '.bashrc',             text = '', fg = 'green' },
+	{ name = '.zshrc',              text = '', fg = 'green' },
+	{ name = '.zshenv',             text = '', fg = 'green' },
+	{ name = '.profile',            text = '', fg = 'green' },
+	{ name = '.gitignore',          text = '', fg = 'red' },
+	{ name = '.gitattributes',      text = '', fg = 'red' },
+	{ name = '.gitmodules',         text = '', fg = 'red' },
+	{ name = 'Cargo.toml',          text = '', fg = 'red' },
+	{ name = 'Cargo.lock',          text = '', fg = 'gray' },
+	{ name = 'Dockerfile',          text = '󰡨', fg = 'blue' },
+	{ name = 'docker-compose.yml',  text = '󰡨', fg = 'blue' },
+	{ name = 'docker-compose.yaml', text = '󰡨', fg = 'blue' },
+	{ name = 'Makefile',            text = '', fg = 'yellow' },
+	{ name = 'justfile',            text = '', fg = 'yellow' },
+	{ name = 'package.json',        text = '', fg = 'green' },
+	{ name = 'README.md',           text = '󰂺', fg = 'cyan' },
+	{ name = 'LICENSE',             text = '', fg = 'yellow' },
+]
+
+prepend_exts = [
+	# Imagens (yellow)
+	{ name = 'png',  text = '', fg = 'yellow' },
+	{ name = 'jpg',  text = '', fg = 'yellow' },
+	{ name = 'jpeg', text = '', fg = 'yellow' },
+	{ name = 'webp', text = '', fg = 'yellow' },
+	{ name = 'gif',  text = '', fg = 'yellow' },
+	{ name = 'svg',  text = '󰜡', fg = 'yellow' },
+	{ name = 'ico',  text = '', fg = 'yellow' },
+	{ name = 'avif', text = '', fg = 'yellow' },
+
+	# Áudio e Vídeo (blue)
+	{ name = 'mp3',  text = '', fg = 'blue' },
+	{ name = 'flac', text = '', fg = 'blue' },
+	{ name = 'wav',  text = '', fg = 'blue' },
+	{ name = 'ogg',  text = '', fg = 'blue' },
+	{ name = 'opus', text = '', fg = 'blue' },
+	{ name = 'mp4',  text = '', fg = 'blue' },
+	{ name = 'mkv',  text = '', fg = 'blue' },
+	{ name = 'webm', text = '', fg = 'blue' },
+	{ name = 'mov',  text = '', fg = 'blue' },
+
+	# Compactados e Pacotes (red / green)
+	{ name = 'zip',      text = '', fg = 'red' },
+	{ name = 'tar',      text = '', fg = 'red' },
+	{ name = 'gz',       text = '', fg = 'red' },
+	{ name = 'xz',       text = '', fg = 'red' },
+	{ name = 'zst',      text = '', fg = 'red' },
+	{ name = '7z',       text = '', fg = 'red' },
+	{ name = 'rar',      text = '', fg = 'red' },
+	{ name = 'rpm',      text = '', fg = 'red' },
+	{ name = 'AppImage', text = '󰣆', fg = 'green' },
+
+	# Documentos (lightcyan)
+	{ name = 'pdf',  text = '', fg = 'lightcyan' },
+	{ name = 'doc',  text = '󰈬', fg = 'lightcyan' },
+	{ name = 'docx', text = '󰈬', fg = 'lightcyan' },
+	{ name = 'odt',  text = '󰈬', fg = 'lightcyan' },
+	{ name = 'xls',  text = '󰈛', fg = 'lightcyan' },
+	{ name = 'xlsx', text = '󰈛', fg = 'lightcyan' },
+	{ name = 'ods',  text = '󰈛', fg = 'lightcyan' },
+	{ name = 'ppt',  text = '󰈧', fg = 'lightcyan' },
+	{ name = 'pptx', text = '󰈧', fg = 'lightcyan' },
+	{ name = 'odp',  text = '󰈧', fg = 'lightcyan' },
+
+	# Código, Godot e Configurações
+	{ name = 'rs',    text = '', fg = 'red' },
+	{ name = 'py',    text = '', fg = 'yellow' },
+	{ name = 'js',    text = '', fg = 'yellow' },
+	{ name = 'jsx',   text = '', fg = 'blue' },
+	{ name = 'ts',    text = '', fg = 'blue' },
+	{ name = 'tsx',   text = '', fg = 'blue' },
+	{ name = 'c',     text = '', fg = 'blue' },
+	{ name = 'h',     text = '', fg = 'magenta' },
+	{ name = 'cpp',   text = '', fg = 'blue' },
+	{ name = 'hpp',   text = '', fg = 'magenta' },
+	{ name = 'java',  text = '', fg = 'red' },
+	{ name = 'lua',   text = '', fg = 'blue' },
+	{ name = 'gd',    text = '', fg = 'blue' },
+	{ name = 'tscn',  text = '', fg = 'cyan' },
+	{ name = 'tres',  text = '', fg = 'lightcyan' },
+	{ name = 'sh',    text = '', fg = 'green' },
+	{ name = 'bash',  text = '', fg = 'green' },
+	{ name = 'zsh',   text = '', fg = 'green' },
+	{ name = 'html',  text = '', fg = 'red' },
+	{ name = 'css',   text = '', fg = 'blue' },
+	{ name = 'scss',  text = '', fg = 'magenta' },
+	{ name = 'sql',   text = '', fg = 'yellow' },
+	{ name = 'json',  text = '', fg = 'yellow' },
+	{ name = 'jsonc', text = '', fg = 'yellow' },
+	{ name = 'toml',  text = '', fg = 'magenta' },
+	{ name = 'yaml',  text = '', fg = 'magenta' },
+	{ name = 'yml',   text = '', fg = 'magenta' },
+	{ name = 'kdl',   text = '', fg = 'cyan' },
+	{ name = 'xml',   text = '󰗀', fg = 'red' },
+	{ name = 'conf',  text = '', fg = 'gray' },
+	{ name = 'ini',   text = '', fg = 'gray' },
+	{ name = 'md',    text = '', fg = 'cyan' },
+	{ name = 'txt',   text = '', fg = 'gray' },
+	{ name = 'log',   text = '', fg = 'gray' },
+	{ name = 'lock',  text = '', fg = 'gray' },
+]
+
+prepend_conds = [
+	{ if = 'orphan',       text = '', fg = 'red' },
+	{ if = 'link & dir',   text = '', fg = 'lightcyan' },
+	{ if = 'link',         text = '', fg = 'lightcyan' },
+	{ if = 'dir & hidden', text = '', fg = 'blue' },
+	{ if = 'dir',          text = '', fg = 'cyan' },
+	{ if = 'exec',         text = '', fg = 'green' },
+	{ if = 'dummy',        text = '', fg = 'red' },
+	{ if = '!dir',         text = '', fg = 'gray' },
+]

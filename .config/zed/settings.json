@@ -1,26 +1,54 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "cli_default_open_behavior": "existing_window",
+  "terminal": {
+    "font_family": "Maple Mono NF"
+  },
+  "proxy": "",
+  "git_panel": {
+    "tree_view": true
+  },
+  "project_panel": {
+    "bold_folder_labels": true
+  },
+  "colorize_brackets": true,
+  "show_whitespaces": "trailing",
+  "relative_line_numbers": "enabled",
   "icon_theme": {
     "mode": "system",
     "light": "Colored Zed Icons Theme Light",
     "dark": "Colored Zed Icons Theme Dark"
   },
+  "cli_default_open_behavior": "new_window",
+  "title_bar": {},
   "disable_ai": true,
-  "git_panel": {
-    "tree_view": true,
+  "use_system_prompts": false,
+  "use_system_path_prompts": false,
+  "which_key": {
+    "enabled": true
   },
-  "colorize_brackets": true,
-  "format_on_save": "on",
-  "ui_font_family": "JetBrainsMono Nerd Font",
-  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "cursor_animation": {
+    "enabled": true
+  },
+  "markdown_preview": {
+    "code_font_family": "Maple Mono NF"
+  },
+  "ui_font_family": "Maple Mono NF",
+  "buffer_font_family": "Maple Mono NF",
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 16.0,
   "theme": {
     "mode": "system",
     "light": "DankShell Light",
-    "dark": "DankShell Dark",
-  },
-  "session": {
-    "trust_all_worktrees": true,
-  },
-  "use_system_prompts": false,
-  "use_system_path_prompts": false,
+    "dark": "DankShell Dark"
+  }
 }

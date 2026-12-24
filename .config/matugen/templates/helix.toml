@@ -1,126 +1,127 @@
-# Dynamic Helix theme for DMS
+# Dynamic Helix theme for DMS (alinhado com DankShell Dark do Zed e Ghostty)
 
-# Syntax highlighting
+# Syntax highlighting (usa paleta dank16 normal como no Zed, evitando tons pastéis lavados)
 
-attribute = 'ansi_bright_cyan'
+attribute = { fg = 'ansi_blue', modifiers = ['italic'] }
 
-type = 'ansi_bright_yellow'
+type = { fg = 'ansi_yellow', modifiers = ['italic'] }
 'type.builtin' = 'ansi_yellow'
-'type.parameter' = 'ansi_bright_yellow'
-'type.enum.variant' = 'ansi_bright_magenta'
-constructor = 'ansi_bright_magenta'
+'type.parameter' = 'ansi_yellow'
+'type.enum.variant' = 'ansi_blue'
+constructor = 'ansi_blue'
 
-constant = 'ansi_bright_blue'
-'constant.builtin' = 'ansi_bright_magenta'
-'constant.builtin.boolean' = 'ansi_bright_magenta'
-'constant.character' = 'ansi_bright_green'
-'constant.character.escape' = 'ansi_bright_red'
-'constant.numeric' = 'ansi_bright_yellow'
-'constant.numeric.integer' = 'ansi_bright_yellow'
-'constant.numeric.float' = 'ansi_bright_yellow'
+constant = 'ansi_bright_red'
+'constant.builtin' = 'ansi_bright_red'
+'constant.builtin.boolean' = 'ansi_bright_red'
+'constant.character' = 'ansi_green'
+'constant.character.escape' = 'ansi_cyan'
+'constant.numeric' = 'ansi_bright_red'
+'constant.numeric.integer' = 'ansi_bright_red'
+'constant.numeric.float' = 'ansi_bright_red'
 
-string = 'ansi_bright_green'
-'string.regexp' = 'ansi_bright_cyan'
-'string.special' = 'ansi_bright_cyan'
-'string.special.path' = 'ansi_bright_blue'
-'string.special.url' = { fg = 'ansi_bright_cyan', underline = { style = 'line' } }
-'string.special.symbol' = 'ansi_bright_magenta'
+string = 'ansi_green'
+'string.regexp' = 'ansi_bright_green'
+'string.special' = 'ansi_cyan'
+'string.special.path' = 'ansi_cyan'
+'string.special.url' = { fg = 'ansi_cyan', underline = { style = 'line' } }
+'string.special.symbol' = 'ansi_cyan'
 
-comment = 'ansi_bright_black'
-'comment.line.documentation' = { fg = 'ansi_bright_black', modifiers = ['italic'] }
-'comment.block.documentation' = { fg = 'ansi_bright_black', modifiers = ['italic'] }
-'comment.unused' = { fg = 'ansi_bright_black', modifiers = ['dim'] }
+# Usa 'outline' em vez de ansi_bright_black (#373f3e) para manter legibilidade sobre o fundo escuro
+comment = { fg = 'outline', modifiers = ['italic'] }
+'comment.line.documentation' = { fg = 'outline', modifiers = ['italic'] }
+'comment.block.documentation' = { fg = 'outline', modifiers = ['italic'] }
+'comment.unused' = { fg = 'outline', modifiers = ['dim', 'italic'] }
 
 variable = 'foreground'
 'variable.builtin' = 'ansi_bright_red'
-'variable.parameter' = 'ansi_bright_cyan'
-'variable.other.member' = 'ansi_bright_cyan'
-'variable.other.member.private' = 'ansi_cyan'
+'variable.parameter' = 'foreground'
+'variable.other.member' = 'ansi_red'
+'variable.other.member.private' = 'ansi_red'
 
-label = 'ansi_bright_yellow'
+label = 'ansi_blue'
 
 punctuation = 'on_surface_variant'
-'punctuation.delimiter' = 'on_surface_variant'
-'punctuation.bracket' = 'on_surface_variant'
-'punctuation.special' = 'ansi_bright_red'
+'punctuation.delimiter' = 'outline'
+'punctuation.bracket' = 'outline'
+'punctuation.special' = 'ansi_red'
 
-keyword = 'ansi_bright_magenta'
-'keyword.control' = 'ansi_bright_magenta'
-'keyword.control.conditional' = 'ansi_bright_magenta'
-'keyword.control.repeat' = 'ansi_bright_magenta'
-'keyword.control.import' = 'ansi_bright_magenta'
-'keyword.control.return' = 'ansi_bright_red'
-'keyword.control.exception' = 'ansi_bright_red'
-'keyword.operator' = 'ansi_bright_cyan'
-'keyword.directive' = 'ansi_bright_red'
-'keyword.function' = 'ansi_bright_magenta'
-'keyword.storage' = 'ansi_bright_magenta'
-'keyword.storage.type' = 'ansi_bright_magenta'
-'keyword.storage.modifier' = 'ansi_bright_magenta'
+keyword = { fg = 'ansi_magenta', modifiers = ['italic'] }
+'keyword.control' = { fg = 'ansi_magenta', modifiers = ['italic'] }
+'keyword.control.conditional' = { fg = 'ansi_magenta', modifiers = ['italic'] }
+'keyword.control.repeat' = { fg = 'ansi_magenta', modifiers = ['italic'] }
+'keyword.control.import' = { fg = 'ansi_magenta', modifiers = ['italic'] }
+'keyword.control.return' = { fg = 'ansi_magenta', modifiers = ['italic'] }
+'keyword.control.exception' = { fg = 'ansi_red', modifiers = ['italic'] }
+'keyword.operator' = 'ansi_cyan'
+'keyword.directive' = 'ansi_red'
+'keyword.function' = { fg = 'ansi_magenta', modifiers = ['italic'] }
+'keyword.storage' = { fg = 'ansi_magenta', modifiers = ['italic'] }
+'keyword.storage.type' = { fg = 'ansi_magenta', modifiers = ['italic'] }
+'keyword.storage.modifier' = { fg = 'ansi_magenta', modifiers = ['italic'] }
 
-operator = 'ansi_bright_cyan'
+operator = 'ansi_cyan'
 
-function = 'ansi_bright_blue'
-'function.builtin' = 'ansi_bright_cyan'
-'function.method' = 'ansi_bright_blue'
+function = 'ansi_blue'
+'function.builtin' = 'ansi_cyan'
+'function.method' = 'ansi_blue'
 'function.method.private' = 'ansi_blue'
-'function.macro' = 'ansi_bright_red'
-'function.special' = 'ansi_bright_red'
+'function.macro' = 'ansi_red'
+'function.special' = 'ansi_red'
 
-tag = 'ansi_bright_magenta'
-'tag.builtin' = 'ansi_bright_magenta'
-namespace = 'ansi_bright_blue'
-special = 'ansi_bright_red'
+tag = 'ansi_blue'
+'tag.builtin' = 'ansi_blue'
+namespace = 'ansi_yellow'
+special = 'ansi_red'
 
 # Markup
 
 'markup.heading' = { fg = 'primary', modifiers = ['bold'] }
-'markup.heading.marker' = 'secondary'
+'markup.heading.marker' = 'ansi_red'
 'markup.heading.1' = { fg = 'primary', modifiers = ['bold'] }
 'markup.heading.2' = { fg = 'secondary', modifiers = ['bold'] }
 'markup.heading.3' = { fg = 'tertiary', modifiers = ['bold'] }
 
-'markup.list' = 'secondary'
-'markup.list.checked' = 'ansi_bright_green'
-'markup.list.unchecked' = 'ansi_bright_yellow'
+'markup.list' = 'ansi_red'
+'markup.list.checked' = 'ansi_green'
+'markup.list.unchecked' = 'ansi_yellow'
 
-'markup.bold' = { modifiers = ['bold'] }
-'markup.italic' = { modifiers = ['italic'] }
+'markup.bold' = { fg = 'ansi_bright_red', modifiers = ['bold'] }
+'markup.italic' = { fg = 'ansi_blue', modifiers = ['italic'] }
 'markup.strikethrough' = { modifiers = ['crossed_out'] }
 
-'markup.link.url' = { fg = 'ansi_bright_cyan', underline = { style = 'line' } }
-'markup.link.label' = 'ansi_bright_blue'
-'markup.link.text' = 'primary'
+'markup.link.url' = { fg = 'ansi_cyan', underline = { style = 'line' } }
+'markup.link.label' = 'ansi_blue'
+'markup.link.text' = { fg = 'ansi_blue', modifiers = ['italic'] }
 
 'markup.quote' = { fg = 'on_surface_variant', modifiers = ['italic'] }
-'markup.raw' = 'ansi_bright_green'
-'markup.raw.inline' = { fg = 'ansi_bright_green', bg = 'surface_container_low' }
-'markup.raw.block' = 'ansi_bright_green'
+'markup.raw' = 'ansi_green'
+'markup.raw.inline' = { fg = 'ansi_green', bg = 'surface_container_low' }
+'markup.raw.block' = 'ansi_green'
 
 'markup.normal.completion' = { fg = 'on_surface', bg = 'surface_container' }
 'markup.normal.hover' = { fg = 'on_surface', bg = 'surface_container' }
 'markup.heading.completion' = { fg = 'primary', modifiers = ['bold'] }
 'markup.heading.hover' = { fg = 'primary', modifiers = ['bold'] }
-'markup.raw.inline.completion' = { fg = 'ansi_bright_green', bg = 'surface_container_low' }
-'markup.raw.inline.hover' = { fg = 'ansi_bright_green', bg = 'surface_container_low' }
+'markup.raw.inline.completion' = { fg = 'ansi_green', bg = 'surface_container_low' }
+'markup.raw.inline.hover' = { fg = 'ansi_green', bg = 'surface_container_low' }
 
-# Version control
+# Version control (alinhado com Zed: added=green, deleted=red, modified=yellow, renamed=blue)
 
 'diff.plus' = 'ansi_green'
-'diff.plus.gutter' = 'ansi_bright_green'
+'diff.plus.gutter' = 'ansi_green'
 'diff.minus' = 'ansi_red'
-'diff.minus.gutter' = 'ansi_bright_red'
-'diff.delta' = 'ansi_blue'
-'diff.delta.gutter' = 'ansi_bright_blue'
-'diff.delta.moved' = 'ansi_bright_cyan'
-'diff.delta.conflict' = 'ansi_bright_magenta'
+'diff.minus.gutter' = 'ansi_red'
+'diff.delta' = 'ansi_yellow'
+'diff.delta.gutter' = 'ansi_yellow'
+'diff.delta.moved' = 'ansi_blue'
+'diff.delta.conflict' = 'error'
 
-# Interface
+# Interface (Material 3 — fundo omitido em background/gutter para manter transparência do terminal)
 
-'ui.background' = { bg = 'background' }
+'ui.background' = {}
 'ui.background.separator' = { fg = 'outline_variant' }
 
-'ui.gutter' = { bg = 'background' }
+'ui.gutter' = {}
 'ui.gutter.selected' = { bg = 'surface_container_low' }
 'ui.linenr' = { fg = 'outline' }
 'ui.linenr.selected' = { fg = 'primary', modifiers = ['bold'] }
@@ -130,10 +131,10 @@ special = 'ansi_bright_red'
 'ui.statusline.normal' = { fg = 'on_primary', bg = 'primary', modifiers = ['bold'] }
 'ui.statusline.insert' = { fg = 'on_secondary', bg = 'secondary', modifiers = ['bold'] }
 'ui.statusline.select' = { fg = 'on_tertiary', bg = 'tertiary', modifiers = ['bold'] }
-'ui.statusline.separator' = { fg = 'outline' }
+'ui.statusline.separator' = { fg = 'outline_variant' }
 
 'ui.bufferline' = { fg = 'on_surface_variant', bg = 'surface_container_low' }
-'ui.bufferline.background' = { bg = 'surface_container_lowest' }
+'ui.bufferline.background' = {}
 'ui.bufferline.active' = { fg = 'on_primary_container', bg = 'primary_container', modifiers = ['bold'] }
 
 'ui.popup' = { fg = 'on_surface', bg = 'surface_container' }
@@ -147,26 +148,27 @@ special = 'ansi_bright_red'
 'ui.help' = { fg = 'on_surface', bg = 'surface_container_high' }
 
 'ui.text' = { fg = 'on_surface' }
-'ui.text.focus' = { fg = 'on_primary_container', bg = 'primary_container' }
+'ui.text.focus' = { fg = 'on_primary_container', bg = 'primary_container', modifiers = ['bold'] }
 'ui.text.inactive' = { fg = 'on_surface_variant', modifiers = ['dim'] }
 'ui.text.info' = { fg = 'on_tertiary_container' }
-'ui.text.directory' = { fg = 'primary' }
+'ui.text.directory' = { fg = 'primary', modifiers = ['bold'] }
 
 'ui.virtual.ruler' = { bg = 'surface_container_low' }
 'ui.virtual.whitespace' = { fg = 'outline_variant' }
 'ui.virtual.indent-guide' = { fg = 'outline_variant' }
-'ui.virtual.inlay-hint' = { fg = 'on_surface_variant', bg = 'surface_container_low' }
+'ui.virtual.inlay-hint' = { fg = 'outline', bg = 'surface_container_low' }
 'ui.virtual.inlay-hint.parameter' = { fg = 'secondary', bg = 'surface_container_low' }
 'ui.virtual.inlay-hint.type' = { fg = 'tertiary', bg = 'surface_container_low' }
-'ui.virtual.wrap' = { fg = 'outline' }
-'ui.virtual.jump-label' = { fg = 'ansi_bright_yellow', modifiers = ['bold'] }
+'ui.virtual.wrap' = { fg = 'outline_variant' }
+'ui.virtual.jump-label' = { fg = 'ansi_yellow', modifiers = ['bold'] }
 
 'ui.menu' = { fg = 'on_surface', bg = 'surface_container' }
 'ui.menu.selected' = { fg = 'on_primary_container', bg = 'primary_container', modifiers = ['bold'] }
 'ui.menu.scroll' = { fg = 'primary', bg = 'surface_container_highest' }
 
-'ui.selection' = { fg = 'on_primary_container', bg = 'primary_container' }
-'ui.selection.primary' = { fg = 'on_secondary_container', bg = 'secondary_container' }
+# Seleção principal em primary_container (como no Ghostty) e secundárias em secondary_container
+'ui.selection' = { fg = 'on_secondary_container', bg = 'secondary_container' }
+'ui.selection.primary' = { fg = 'on_primary_container', bg = 'primary_container' }
 
 'ui.highlight' = { bg = 'surface_container_high' }
 'ui.highlight.frameline' = { fg = 'on_error_container', bg = 'error_container' }
@@ -191,15 +193,15 @@ special = 'ansi_bright_red'
 
 # Diagnostics and snippets
 
-warning = 'ansi_bright_yellow'
+warning = 'ansi_yellow'
 error = 'error'
-info = 'ansi_bright_blue'
-hint = 'ansi_bright_cyan'
+info = 'primary'
+hint = 'ansi_blue'
 
 diagnostic = { underline = { color = 'outline', style = 'curl' } }
-'diagnostic.hint' = { underline = { color = 'ansi_bright_cyan', style = 'curl' } }
-'diagnostic.info' = { underline = { color = 'ansi_bright_blue', style = 'curl' } }
-'diagnostic.warning' = { underline = { color = 'ansi_bright_yellow', style = 'curl' } }
+'diagnostic.hint' = { underline = { color = 'ansi_blue', style = 'curl' } }
+'diagnostic.info' = { underline = { color = 'primary', style = 'curl' } }
+'diagnostic.warning' = { underline = { color = 'ansi_yellow', style = 'curl' } }
 'diagnostic.error' = { underline = { color = 'error', style = 'curl' } }
 'diagnostic.unnecessary' = { modifiers = ['dim'] }
 'diagnostic.deprecated' = { modifiers = ['crossed_out'] }
@@ -261,4 +263,3 @@ ansi_bright_blue = '{{dank16.color12.default.hex}}'
 ansi_bright_magenta = '{{dank16.color13.default.hex}}'
 ansi_bright_cyan = '{{dank16.color14.default.hex}}'
 ansi_bright_white = '{{dank16.color15.default.hex}}'
-
