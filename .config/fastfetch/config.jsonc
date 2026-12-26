@@ -1,33 +1,116 @@
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/logo.txt",
+    "color": {
+      "1": "light_cyan",
+      "2": "dim_magenta"
+    },
+    "padding": {
+      "top": 2
+    }
+  },
+  "display": {
+      "separator": "  →  ",
+      "key" : {
+        "type": "both-2",
+        "width": 13
+      }
+  },
   "modules": [
-    "title",
-    "separator",
-    "cpu",
-    "gpu",
     {
-      "type": "display",
-      "format": "{width}x{height} @ {refresh-rate} Hz ({inch}\")"
+      "type": "title",
+      "format": "{#bold_bright_blue}{user-name}{#} at {#bold_bright_blue}{host-name}{#}"
     },
-    "disk",
-    "memory",
-    "separator",
-    "os",
-    "kernel",
-    "wm",
-    "shell",
-    "terminal",
-    "terminalfont",
-    "separator",
-    "uptime",
-    {
-      "type": "command",
-      "key": "OS Age",
-      "text": "b=$(stat -c %W / 2>/dev/null); m=$(stat -c %W /etc/machine-id 2>/dev/null); [ \"${m:-0}\" -gt 0 ] && ([ \"${b:-0}\" -le 0 ] || [ \"$m\" -lt \"$b\" ]) && b=$m; [ \"${b:-0}\" -le 0 ] && b=$(stat -c %Y /etc/machine-id); d=$(( ($(date +%s) - b) / 86400 )); if [ \"$d\" -ge 365 ]; then printf '%dy %dd (%s)' $((d/365)) $((d%365)) \"$(date -d \"@$b\" +%Y-%m-%d)\"; elif [ \"$d\" -eq 1 ]; then printf '1 day (%s)' \"$(date -d \"@$b\" +%Y-%m-%d)\"; else printf '%d days (%s)' \"$d\" \"$(date -d \"@$b\" +%Y-%m-%d)\"; fi"
-    },
-    "packages",
-    "localip",
     "break",
-    "colors"
+    {
+      "type": "cpu",
+      "key": "cpu ",
+      "keyColor": "light_blue",
+      "format": "{name} {#light_blue}({cores-logical}){#}"
+    },
+    {
+      "type": "gpu",
+      "key": "gpu ",
+      "keyColor": "light_blue",
+      "format": "{name}"
+    },
+    {
+      "type": "memory",
+      "key": "ram ",
+      "keyColor": "light_blue",
+      "format": "{used} {#light_blue}of{#} {total}"
+    },
+    {
+      "type": "disk",
+      "key": "disk",
+      "keyColor": "light_blue",
+      "folders": "/",
+      "format": "{size-used} {#light_blue}of{#} {size-total}"
+    },
+    "break",
+    {
+      "type": "os",
+      "key": "os  ",
+      "keyColor": "blue",
+      "format": "{name} {version-id}"
+    },
+    {
+      "type": "kernel",
+      "key": "ker ",
+      "keyColor": "blue",
+      "format": "{release}"
+    },
+    {
+      "type": "wm",
+      "key": "wm  ",
+      "keyColor": "blue",
+      "format": "{pretty-name} {version} {#blue}({protocol-name}){#}"
+    },
+    {
+      "type": "packages",
+      "key": "pkgs",
+      "keyColor": "blue",
+      "format": "{all} {#blue}{?flatpak-all}({flatpak-all} Flatpaks){?}{#}"
+    },
+    {
+      "type": "shell",
+      "key": "sh  ",
+      "keyColor": "blue",
+      "format": "{pretty-name} {version}"
+    },
+    {
+      "type": "terminal",
+      "key": "term",
+      "keyColor": "blue",
+      "format": "{pretty-name} {version}"
+    },
+    "break",
+    {
+      "type": "disk",
+      "key": "age ",
+      "keyColor": "dim_blue",
+      "keyIcon": "󰮢",
+      "folders": "/",
+      "format": "{days} days {#dim_blue}({create-time:10}){#}"
+    },
+    {
+      "type": "uptime",
+      "key": "up  ",
+      "keyColor": "dim_blue",
+      "format": "{formatted}"
+    },
+    {
+      "type": "localip",
+      "key": "ip  ",
+      "keyColor": "dim_blue",
+      "format": "{ipv4}"
+    },
+    "break",
+    {
+      "type":"custom",
+      "format": "{#yellow}󰮯 {#magenta}󰊠 {#cyan}󰊠 {#blue}󰊠 {#green}󰊠 {#red}󰊠 {#light_black}󰊠 {#white}󰊠{#}"
+    }
   ]
 }
